@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="logo">🎵 Music Portal</div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="favorites.html" class="nav-link">Favorites</a>
+                <a href="about.html" class="nav-link">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="search-section">
+            <h1>Search Music</h1>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Song, Artist, Album...">
+                <button id="searchBtn" class="btn-search">Search</button>
+            </div>
+        </div>
+
+        <div id="errorBox" class="error-box hidden"></div>
+
+        <div id="resultsContainer" class="results-grid">
+        </div>
+    </main>
+
+    <footer class="player-bar">
+        <div class="player-container">
+            <div class="player-info">
+                <div class="player-details">
+                    <div class="player-title" id="playerTitle">Select Music</div>
+                    <div class="player-artist" id="playerArtist">Artist</div>
+                </div>
+            </div>
+            <div class="player-controls">
+                <button id="playBtn" class="btn-play">▶</button>
+                <input type="range" id="progressBar" class="progress-bar" min="0" max="100" value="0">
+                <button id="stopBtn" class="btn-stop">⏹</button>
+                <div class="volume-control">
+                    <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="70">
+                </div>
+            </div>
+            <div class="player-time">
+                <span id="currentTime">0:00</span> / <span id="duration">0:00</span>
+            </div>
+        </div>
+        <audio id="audioPlayer"></audio>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
